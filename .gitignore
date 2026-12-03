@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/
+artifacts/.matplotlib/
+artifacts_uci/
+*.pyc
+provenance.json
+split_ids.csv
+test_predictions.csv
+

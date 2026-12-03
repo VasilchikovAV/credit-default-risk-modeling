@@ -1,0 +1,84 @@
+{
+  "run_type": "retrain_previously_selected_configuration",
+  "selection": "Original notebook: 7 manual configurations; winner fixed before this run",
+  "calibration": "Not applied: rejected by original validation experiment",
+  "threshold_source": "Original validation scenario; fixed at 0.24, not retuned on test",
+  "data": {
+    "source": "https://archive.ics.uci.edu/static/public/350/data.csv",
+    "sha256": "45bcf4df62ff2e237a74eb155cabfb4bbbc171219a0637daef44fdad07503dd0",
+    "rows": 30000
+  },
+  "split_sizes": {
+    "train": 17995,
+    "validation": 4501,
+    "calibration": 3000,
+    "test": 4504
+  },
+  "raw_features": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "seed": 42,
+  "bootstrap_repeats": 200,
+  "model_parameters": {
+    "categorical_features": "from_dtype",
+    "class_weight": null,
+    "early_stopping": false,
+    "interaction_cst": null,
+    "l2_regularization": 5,
+    "learning_rate": 0.07,
+    "loss": "log_loss",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 180,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "monotonic_cst": null,
+    "n_iter_no_change": 10,
+    "random_state": 42,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "environment": {
+    "python": "3.12.14",
+    "created_at_utc": "2026-11-03T20:48:00.218391+00:00",
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.8.0",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "checks": {
+    "serialization_equal": true,
+    "column_order_equal": true,
+    "groups_disjoint": true
+  }
+}
